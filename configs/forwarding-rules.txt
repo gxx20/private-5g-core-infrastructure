@@ -1,0 +1,7 @@
+-P FORWARD ACCEPT
+-A FORWARD -s 192.0.2.1/32 -d 10.45.0.3/32 -i veth-core -o ogstun -j ACCEPT
+-A FORWARD -s 10.45.0.3/32 -d 192.0.2.1/32 -i ogstun -o veth-core -j ACCEPT
+-A FORWARD -s 192.0.2.1/32 -d 10.45.0.2/32 -i veth-core -o ogstun -j ACCEPT
+-A FORWARD -s 10.45.0.2/32 -d 192.0.2.1/32 -i ogstun -o veth-core -j ACCEPT
+-A FORWARD -i veth-core -j DROP
+-A FORWARD -i ogstun -j DROP

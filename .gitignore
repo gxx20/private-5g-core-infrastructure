@@ -1,0 +1,16 @@
+*.pcap*
+*.cap
+*.env
+.env*
+*.key
+*.pem
+*.log
+.5g-secrets/
+ue*.yaml
+!ue.modele.yaml
+*.zip
+*.vmdk
+*.vmx
+__pycache__/
+.DS_Store
+Thumbs.db
